@@ -70,12 +70,9 @@ Project: *From Control Practices to Agency-Space: Measuring What Controlling Gro
 ### Current Projects and Manuscripts
 
 1. **Unsolicited scholarly invitations** — *Unsolicited Scholarly Invitations to Mental Health Clinicians and Researchers*, an SSRN preprint reviewing scholarly invitations and proposing a one-time U.S. survey of recalled exposure, judgments, actions, and reported consequences among mental health clinicians and researchers. Survey planned; no participant findings reported.
-2. **Reproducible text-analysis methods paper** — *A pre-registered, benchmark-tested method for finding structure in first-person narratives, and its mostly negative results in accounts of coercion and undue influence*, a preprint posted on SSRN. The paper develops
-   provenance-controlled corpus construction, benchmark gating, falsification
-   logic, and reproducible analysis for first-person narratives of coercion and
-   undue influence.
-3. **Agency-Space Theory** — *Undue Influence as Dynamic Constraint of
-   Agency-Space: A Mechanism-Level Theory of Conscious Agency Under Control*,
+2. **Reproducible text-analysis methods paper** — *Shared linguistic structure in institutionally recorded accounts of coercion: A pre-registered test and the role of document form*, an SSRN preprint. The preregistered analysis found no stable linguistic pattern shared across the six domains studied. In a later comparison with accounts of other hardships, document form explained more of the variation in language than whether the accounts described coercion.
+3. **Agency-Space Theory** — *What Can a Choice Tell Us About Undue Influence?
+   An Agency-Space Theory Account*,
    public PsyArXiv preprint.
 4. **Agency constriction content-analysis project** — provenance-controlled
    empirical study testing descriptive entailments of Agency-Space Theory in

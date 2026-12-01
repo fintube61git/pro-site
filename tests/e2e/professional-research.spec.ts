@@ -10,7 +10,7 @@ test("research navigation, sections, and professional links work", async ({ page
   await expect(page.locator('#nav-menu a[href="research.html"]')).toHaveAttribute("aria-current", "page");
   await page.getByLabel("On this page").getByRole("link", { name: "Agency-Space Theory", exact: true }).click();
   await expect(page.locator("#agency-space")).toBeInViewport();
-  await expect(page.getByRole("link", { name: "Read the public Agency-Space Theory preprint on PsyArXiv" })).toHaveAttribute("href", "https://doi.org/10.31234/osf.io/hjwp3_v1");
+  await expect(page.getByRole("link", { name: "Read the public Agency-Space Theory preprint on PsyArXiv" })).toHaveAttribute("href", "https://doi.org/10.31234/osf.io/hjwp3_v3");
   await page.getByRole("link", { name: "Fielding study below", exact: true }).click();
   await expect(page).toHaveURL(/#fielding-project$/);
   await expect(page.locator("#fielding-project")).toBeInViewport();
