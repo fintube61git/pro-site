@@ -74,9 +74,6 @@ Project: *From Control Practices to Agency-Space: Measuring What Controlling Gro
 3. **Agency-Space Theory** — *What Can a Choice Tell Us About Undue Influence?
    An Agency-Space Theory Account*,
    public PsyArXiv preprint.
-4. **Agency constriction content-analysis project** — provenance-controlled
-   empirical study testing descriptive entailments of Agency-Space Theory in
-   first-person coercion and undue-influence narratives; in development.
 
 ## RESEARCH METHODS AND TECHNICAL CAPABILITIES
 
